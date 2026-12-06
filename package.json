@@ -1,6 +1,6 @@
 {
 	"name": "ezmon",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"module": "./src/server.js",
 	"private": true,
 	"scripts": {
