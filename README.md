@@ -99,23 +99,30 @@ bun logs      # Monitor logs in real-time
 
 ---
 
-## 🐳 Docker
+## Run with Docker Compose
 
-**Build the Docker image:**
+1. Copy the example compose file and the settings file:
 
-```bash
-docker build -t ezmon .
-```
+   ```bash
+   cp compose.example.yml compose.yml
+   cp .env.example .env
+   ```
 
-**Run the compose script:**
+2. Fill in `.env`: `API_KEY` and `MONGO_URI` (the example's Mongo service is at `mongo:27017`), and change the Mongo password in `compose.yml`.
+3. Start it:
 
-```bash
-docker compose up -d
-```
+   ```bash
+   docker compose up -d
+   ```
 
-* Frontend available at `/dist`
-* Backend exposed on port `5000`
-* PM2 manages all processes inside the container
+You should see ezmon at http://localhost:5000. Its data lives in `./ezmon-data`; back that folder up.
+
+## Run behind a reverse proxy
+
+ezmon works behind any reverse proxy (Traefik, Caddy, nginx, a cloud load balancer) or none. Point the proxy at port 5000 of the container.
+
+- **HTTPS**: serve ezmon over HTTPS. Write requests carry the API key.
+- **Client IP**: nothing to set. ezmon does not use the client address.
 
 ---
 
