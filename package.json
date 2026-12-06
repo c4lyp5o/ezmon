@@ -26,14 +26,14 @@
 	"dependencies": {
 		"@elysiajs/openapi": "^1.4.17",
 		"@elysiajs/static": "^1.4.12",
-		"cron": "^4.4.1",
+		"cron": "^4.4.2",
 		"deadslog": "^2.0.0",
 		"elysia": "^1.4.32",
-		"mongoose": "^9.12.3"
+		"mongoose": "^9.13.2"
 	},
 	"devDependencies": {
-		"@types/bun": "latest",
-		"concurrently": "^10.0.7",
-		"@biomejs/biome": "2.6.8"
+		"@biomejs/biome": "2.6.10",
+		"@types/bun": "^1.4.5",
+		"concurrently": "^10.1.0"
 	}
 }
