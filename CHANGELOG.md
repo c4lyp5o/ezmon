@@ -4,6 +4,8 @@ All notable changes to ezmon are recorded here. The format follows [Keep a Chang
 
 ## [Unreleased]
 
+## [1.0.4] - 2027-01-01
+
 ### Changed
 - Dependencies updated, including cron 5.
 
