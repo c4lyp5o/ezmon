@@ -4,6 +4,9 @@ All notable changes to ezmon are recorded here. The format follows [Keep a Chang
 
 ## [Unreleased]
 
+### Changed
+- Removed the unused `cron` package.
+
 ## [1.0.4] - 2027-01-01
 
 ### Changed
